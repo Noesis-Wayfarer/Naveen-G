@@ -1,111 +1,108 @@
 <div align="center">
 
----
+# Naveen G
 
-# ⌬ Noesis ⌁ Wayfarer ✧⟡
+**Computer Science Undergraduate | Artificial Intelligence & Machine Learning**
 
-*A traveler through questions, not a settler of answers...*
-
----
-
-⌬ **Systems**  - The search for patterns, structure, and the relationships that give rise to complexity.
-
-⌁ **Exploration** - Following questions across disciplines, even when the path is uncertain.
-
-✧ **Discovery**  - The moments of insight that make the pursuit worthwhile.
-
-⟡ **Frontier**  - A reminder that every answer reveals another horizon still waiting to be explored.
-
+*Learning, building and exploring the ideas behind computing and intelligence.*
 
 </div>
 
----
+## About
 
-> Every answer seems to uncover a few more questions. 
-> The pursuit of understanding can feel endless, but that's part of what makes it interesting.
+I'm an undergraduate pursuing a B.Tech in Computer Science and Engineering with a specialisation in Artificial Intelligence and Machine Learning.
 
----
-## About Me
+I'm interested in understanding how computing works and what we can create with it. My curiosity also takes me into other fields such as psychology, cognitive science and philosophy. I enjoy discovering how different subjects approach questions about learning, reasoning and intelligence.
 
-What keeps pulling me back is intelligence itself. I find myself wondering how reasoning emerges, why memory works the way it does, and whether the things we call understanding or creativity can ever be recreated in machines.
+I'm at the beginning of this journey. I'm building my foundations through study and practical work while learning from people with different experiences and perspectives.
 
-Those questions lead me to psychology, cognitive science, evolution, physics, cosmology, and the deep ocean.
+This profile is a record of that process through projects and technical explorations.
 
-> Different fields. Different questions. Somehow, they all feel like pieces of the same puzzle.
+## Technical Interests
 
-I'm still early in the journey and my goal isn't to collect answers as quickly as possible, but to develop a better understanding of the questions worth asking in the first place.
+I'm interested in the problems that shape the development of computing and the possibilities that future research may open up.
 
+- **Machine Learning** — How can machines learn useful patterns and perform reliably when faced with unfamiliar information?
+- **Computer Vision** — How can computers interpret visual information and make sense of the environments around them?
+- **Learning & Adaptation** — How can computational models learn with less data and adapt to changing conditions?
+- **Reliable AI** — How can we make machine learning systems more understandable and dependable?
+- **Computational Models of Cognition** — What can the study of human learning and reasoning contribute to computational models?
+- **Complex Systems** — How do simple interactions give rise to behaviour that is difficult to predict?
 
----
+These are areas I hope to understand and explore further.
 
-## Current Exploration
+## Technical Skills & Tools
 
-*Areas I'm actively exploring and building through project and study*
+Technologies I've encountered through academic work and projects.
 
-`AI / Machine Learning` · `LLM Engineering` · `Agentic AI` · `Retrieval-Augmented Generation (RAG)` · `Knowledge Systems` · `Autonomous Systems` · `Computer Vision`
+**Programming**
 
----
+Python · SQL
 
-## Questions I Explore
+**Libraries**
 
-> What is intelligence, really?
->
-> How does learning emerge from simple rules?
->
-> Why does reasoning arise and where does intuition come from?
->
-> What are we still missing about how humans think?
->
-> Can a machine ever understand or only become increasingly convincing?
->
-> Why do simple systems sometimes give rise to astonishing complexity?
->
-> How much of reality do we actually understand—and how much remains beyond the limits of our current questions?
->
-> What don't we know simply because we haven't yet learned how to look?
+NumPy · Pandas · Scikit-learn · OpenCV
 
+**Machine Learning & Computer Vision**
 
----
+YOLO · Object Detection · Predictive Modelling
 
+**Development & Visualisation**
 
-## The Throughline
+Git · GitHub · Streamlit · Plotly
 
-🌊 **Frontiers** :
-Places and ideas not yet explored.
+## Areas of Development
 
-🧠 **Intelligence** :
-How minds emerge, learn, reason, and understand.
+I'm working towards building the knowledge and practical skills needed to take on more challenging problems in computing.
 
-🌌 **Unknowns** :
-Questions larger than current answers.
+My current priorities are:
 
----
+- Strengthening programming fundamentals and problem-solving.
+- Developing mathematical and statistical foundations for machine learning.
+- Understanding algorithms and the reasoning behind their design.
+- Gaining practical experience in computer vision and image processing.
+- Improving software development and project organisation.
+- Learning how to design experiments and communicate their findings.
 
-## Currently Learning
+## Academic & Research Interests
 
-* Memory and Reasoning in Humans and Machines
-* Systems Thinking and Complexity
-* Cognitive Science Foundations
-* The History of Scientific and Philosophical Ideas
+My interest in intelligence and learning also draws me towards subjects outside computer science.
 
----
+I'd like to explore:
 
-## Learning Philosophy
+- **Cognitive Science** — How people think and learn.
+- **Psychology** — Human behaviour and the processes behind perception and memory.
+- **Philosophy of Mind** — Questions about consciousness and understanding.
+- **Evolution** — How intelligence and complex abilities develop over time.
+- **Complex Systems** — How interactions between simple elements produce larger patterns.
 
-I'd rather sit with an honest *"I don't know yet"* than reach for a confident answer I haven't actually earned.
+I'm interested in the different perspectives these fields offer and the connections that may emerge between them.
 
-Uncertainty isn't comfortable, but it often seems to be where the most interesting questions live.
+## How I Approach My Work
 
-I've come to believe that curiosity is what gives uncertainty a direction and curiosity isn't what comes before knowledge; it's the process that creates it.
+- **Understand the problem.** Take time to examine what needs to be solved.
+- **Question and explore.** Consider different approaches before settling on one.
+- **Learn the fundamentals.** Understand the concepts behind the tools being used.
+- **Test and evaluate.** Examine results rather than relying on assumptions.
+- **Accept limitations.** Recognise mistakes and identify what needs improvement.
+- **Share knowledge.** Learn through discussion and make useful findings accessible to others.
 
-Knowledge is what emerges from following that direction.
+## Opportunities & Collaboration
 
-I think curiosity holds up better than certainty does because certainty isn't the destination—curiosity is the reason you keep moving.
+I'm open to opportunities that help me gain experience and contribute to meaningful work.
 
----
+I'm particularly interested in:
+
+- Learning from experienced engineers and researchers.
+- Collaborating on Machine Learning and Computer Vision projects.
+- Participating in research and technical experiments.
+- Internship opportunities with practical engineering exposure.
+- Connecting with people who enjoy exchanging ideas and solving challenging problems.
+
+I welcome constructive feedback and opportunities to learn alongside others.
 
 <div align="center">
 
->*Still mapping. Still walking. More questions than when I started — and that feels like the right direction.*
+*Understand deeply. Build deliberately. Improve continuously.*
 
 </div>
